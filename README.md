@@ -1,6 +1,5 @@
 # Hi, I'm chaoking320 · T-Superman (ShanYi·AI)
 
-Independent developer & backend architect in Shanghai.  
 Building readable, pragmatic open-source tools across **industrial scheduling**, **observability**, **distributed systems**, and **civic utilities**.
 
 - Website: **[shanyiai.site](https://shanyiai.site)** ([English](https://shanyiai.site/en)) · **[Open Source Matrix](https://shanyiai.site/opensource)**
