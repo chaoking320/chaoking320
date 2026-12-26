@@ -11,11 +11,10 @@ Building readable, pragmatic open-source tools across **industrial scheduling**,
 
 | Project | Description | Live / Showcase | Write-up |
 | :--- | :--- | :--- | :--- |
-| **[zhipai-aps](https://github.com/chaoking320/zhipai-aps)** | Java 17 + OptaPlanner 9.44 (Bavet) finite-capacity scheduling engine & What-if sandbox (`Apache-2.0`, zero DB) | [Live Sandbox](https://aps.demo.shanyiai.site) | [中文](https://shanyiai.site/article/zhipai-aps) · [EN](https://shanyiai.site/en/article/zhipai-aps) |
-| **[lightpulse-apm](https://github.com/chaoking320/lightpulse-apm)** | Lightweight, zero-intrusion APM suite: host dashboard, synthetic probing, alerting (ES / MySQL) | [Live Tool](https://apm.demo.shanyiai.site/) | [中文](https://shanyiai.site/article/lightpulse-apm) · [EN](https://shanyiai.site/en/article/lightpulse-apm) |
 | **[eleccloud](https://github.com/chaoking320/eleccloud)** | Two-tier (L1 in-memory + L2 persistent) distributed retry platform for Spring Boot 2.7/3.x | [Live Demo](https://retry.demo.shanyiai.site/) | [中文](https://shanyiai.site/article/eleccloud-two-tier-retry) · [EN](https://shanyiai.site/en/article/eleccloud-two-tier-retry) |
+| **[lightpulse-apm](https://github.com/chaoking320/lightpulse-apm)** | Lightweight, zero-intrusion APM suite: host dashboard, synthetic probing, alerting (ES / MySQL) | [Live Tool](https://apm.demo.shanyiai.site/) | [中文](https://shanyiai.site/article/lightpulse-apm) · [EN](https://shanyiai.site/en/article/lightpulse-apm) |
 | **[shanghai-metro-fare-2026](https://github.com/chaoking320/shanghai-metro-fare-2026)** | 2026 Shanghai Metro fare lookup & commuter pass optimizer (`MIT`, 87 KB compressed fare matrix) | [Live Tool](https://metro.shanyiai.site/) | [中文](https://shanyiai.site/article/shanghai-metro-v3) · [EN](https://shanyiai.site/en/article/shanghai-metro-v3) |
-
+| **[zhipai-aps](https://github.com/chaoking320/zhipai-aps)** | Java 17 + OptaPlanner 9.44 (Bavet) finite-capacity scheduling engine & What-if sandbox (`Apache-2.0`, zero DB) | [Live Sandbox](https://aps.demo.shanyiai.site) | [中文](https://shanyiai.site/article/zhipai-aps) · [EN](https://shanyiai.site/en/article/zhipai-aps) |
 ---
 
 ## Tech Stack
